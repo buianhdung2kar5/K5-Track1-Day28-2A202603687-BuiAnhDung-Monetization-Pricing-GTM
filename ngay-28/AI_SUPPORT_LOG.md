@@ -14,3 +14,7 @@ Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **T
 | Trạm 3: cách tính giá trần | Theo nhân công, không theo giá trị | Chấp nhận | Chủ trung tâm tự kiểm được bằng bảng lương |
 | Trạm 3: giá bán | 5.800đ mỗi cuộc hoàn thành | Chấp nhận | Trên sàn 5.462đ, dưới trần 6.000đ; đã kiểm bằng công thức trong file, biên 68,6% |
 | Trạm 3: xử lý khi containment dưới ngưỡng | Tăng containment trước, không tăng giá | Chấp nhận | Giá đã gần trần nên không còn chỗ tăng |
+| Trạm 4: pain moment và điểm nhúng | 21h, phụ huynh nhắn chưa ai trả lời; gắn vào Zalo OA và fanpage | Chấp nhận | Đúng nơi và đúng giờ tin nhắn dồn lại |
+| Trạm 4: chọn một kênh 90 ngày | Partner-led qua EduManager | Chấp nhận | Doanh thu 468 USD/tháng nằm trong vùng chết; EduManager có sẵn 1.200 trung tâm |
+| Trạm 4: kế hoạch 90 ngày | 3 trung tâm, rồi 15, chỉ mở rộng khi containment đạt 60% | Chấp nhận | Một người làm, tháng đầu cần làm tận tay |
+| Trạm 4: đối tác được gì ngoài hoa hồng | Trợ lý là tính năng giữ khách cho EduManager | Chấp nhận | Bỏ mình thì họ mất tính năng, doanh thu chia và dữ liệu lịch học thử |
