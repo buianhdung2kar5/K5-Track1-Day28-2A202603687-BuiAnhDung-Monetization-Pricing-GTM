@@ -18,3 +18,7 @@ Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **T
 | Trạm 4: chọn một kênh 90 ngày | Partner-led qua EduManager | Chấp nhận | Doanh thu 468 USD/tháng nằm trong vùng chết; EduManager có sẵn 1.200 trung tâm |
 | Trạm 4: kế hoạch 90 ngày | 3 trung tâm, rồi 15, chỉ mở rộng khi containment đạt 60% | Chấp nhận | Một người làm, tháng đầu cần làm tận tay |
 | Trạm 4: đối tác được gì ngoài hoa hồng | Trợ lý là tính năng giữ khách cho EduManager | Chấp nhận | Bỏ mình thì họ mất tính năng, doanh thu chia và dữ liệu lịch học thử |
+| Trạm 5: trả lời ba câu của người duyệt mua | Chỉ nói theo bảng đã duyệt, không huấn luyện trên dữ liệu khách, báo trước 30 ngày và cho xuất CSV | Chấp nhận | Là các cam kết cụ thể, kiểm được; điều khoản API còn phải kiểm lại |
+| Trạm 3 (soát lại): khách tiết kiệm bao nhiêu | Lúc gợi ý giá, AI bỏ sót công xử lý 900 ca chuyển; tính lại chỉ tiết kiệm khoảng 0,42 triệu/tháng | Một phần | Giữ giá 5.800đ nhưng ghi rủi ro lên trang và đo ở tháng 1 |
+| Trạm 3 (soát lại): có nên hạ giá | Hạ còn 5.500đ để khách tiết kiệm khoảng 1,05 triệu | Từ chối | Giữ biên để còn chia 30% cho đối tác (55,2% so với khoảng 53%) |
+| Trạm 5: báo cáo tháng và việc còn thiếu | 4 con số: cuộc, lịch học thử, đăng ký, phí; tài liệu thiếu hạn 31/12/2026 | Chấp nhận | Chủ trung tâm đọc được bằng tiền và lịch học |
