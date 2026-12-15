@@ -92,11 +92,11 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Bùi Anh Dũng
+- Mã học viên: 2A202603687
+- Lớp: Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
