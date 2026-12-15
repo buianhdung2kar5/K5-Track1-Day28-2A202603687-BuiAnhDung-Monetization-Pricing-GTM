@@ -10,3 +10,7 @@ Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **T
 | Trạm 2: chấm Attribution và Autonomy | Cả hai Trung bình | Chấp nhận | Log đo được cuộc nào AI tự xong, nhưng chưa chứng minh được việc đăng ký học là nhờ AI |
 | Trạm 2: tìm 2 sản phẩm thật để so giá | Fin (tính theo kết quả) và Fchat (gói tháng) | Chấp nhận | Một sản phẩm quốc tế tính theo kết quả, một sản phẩm Việt Nam trả cố định |
 | Trạm 2: chọn value metric | Hybrid: phí nền gồm 1.200 cuộc hoàn thành, vượt tính thêm | Chấp nhận | Phí nền bù được hạ tầng khi tháng vắng khách |
+| Trạm 3: chọn biến thể HITL | A, trung tâm tự xử lý ca chuyển người | Chấp nhận | Biến thể B làm giá sàn 13.176đ, cao hơn trần 6.000đ |
+| Trạm 3: cách tính giá trần | Theo nhân công, không theo giá trị | Chấp nhận | Chủ trung tâm tự kiểm được bằng bảng lương |
+| Trạm 3: giá bán | 5.800đ mỗi cuộc hoàn thành | Chấp nhận | Trên sàn 5.462đ, dưới trần 6.000đ; đã kiểm bằng công thức trong file, biên 68,6% |
+| Trạm 3: xử lý khi containment dưới ngưỡng | Tăng containment trước, không tăng giá | Chấp nhận | Giá đã gần trần nên không còn chỗ tăng |
