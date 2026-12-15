@@ -100,9 +100,9 @@ flowchart LR
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: chủ trung tâm tiếng Anh trả từ ngân sách nhân sự, 5.800đ mỗi cuộc tư vấn hoàn thành, có phí nền 1.200 cuộc mỗi tháng.
+- Dòng 2 · Mỗi đơn vị có lãi không: có, chi phí 1.821đ cho giá bán 5.800đ, biên lãi gộp 68,6%, giữ được biên 60% khi containment từ 54,9% (chưa trừ phần chia cho đối tác).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: qua EduManager, trợ lý nằm trong Zalo OA của trung tâm; chỉ trả lời theo bảng đã duyệt và báo trước 30 ngày nếu ngừng.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,12 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Thế nào là một cuộc hoàn thành? Trả lời sai hoặc chuyển người có tính phí không? | Ghi định nghĩa cuộc hoàn thành vào dòng Value metric, nói rõ cuộc chuyển người không tính phí |
+| Tỷ lệ 70% sẽ kiểm chứng trên bao nhiêu cuộc thật? | Ghi ở Tháng 1: đo trên toàn bộ hội thoại của 3 trung tâm, ước khoảng 9.000 cuộc |
+| Có bằng chứng phản hồi ngay làm tăng lịch học thử hoặc đăng ký không? | Nói thẳng là chưa có, tháng 1 so số trước và sau |
+| (Đọc nhầm) 25 triệu được hiểu là chi phí qua đối tác | Ghi rõ 25 triệu là chi phí nếu tự đi bán |
