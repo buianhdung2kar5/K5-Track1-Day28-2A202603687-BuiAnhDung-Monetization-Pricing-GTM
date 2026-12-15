@@ -4,4 +4,6 @@ Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **T
 
 | Prompt | AI nói | Quyết định | Vì sao |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Trạm 1: gợi ý câu định vị và túi tiền | Câu B, trực tin nhắn ca tối, túi nhân sự | Chấp nhận | Tiền trả hai tư vấn viên ca tối đã có sẵn trong ngân sách |
+| Trạm 1: định nghĩa một job | Hội thoại trả lời xong, không chuyển người, không hỏi lại trong 24 giờ | Chấp nhận | Đếm tự động được từ log, khớp cách đo containment của đề |
+| Trạm 1: việc nào để người làm | Để người cả ưu đãi học phí và tư vấn lộ trình (lúc đầu mình chỉ giữ ca khó và phụ huynh muốn gặp người) | Chấp nhận | Tránh trợ lý hứa giảm giá chưa được duyệt hoặc khuyên sai khóa |
